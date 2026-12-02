@@ -12,7 +12,7 @@ export function App() {
       <BrowserRouter>
         <div className="min-h-screen flex flex-col bg-page text-ink transition-colors duration-200">
           <Navbar />
-          <div className="flex-1">
+          <div className="flex-1 pt-16 md:pt-[72px]">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/projects/:slug" element={<ProjectDetails />} />

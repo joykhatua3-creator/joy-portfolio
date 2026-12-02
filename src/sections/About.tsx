@@ -5,7 +5,7 @@ import { SectionHeading } from "../components/SectionHeading";
 
 export function About() {
   return (
-    <section id="about" className="section-padding border-t border-line/70">
+    <section id="about" className="section-padding scroll-mt-20 border-t border-line/70">
       <div className="container-shell">
         <ScrollReveal>
           <SectionHeading

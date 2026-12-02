@@ -7,6 +7,10 @@ dist-ssr/
 *.local
 *.tsbuildinfo
 
+# Standalone showcase project repositories (pushed separately)
+showcase-projects/
+DEV_JOY_Code_Guide.pdf
+
 # Environment variables
 .env
 .env.local

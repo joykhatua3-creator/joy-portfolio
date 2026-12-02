@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden pt-14 pb-20 md:pt-20 md:pb-24 lg:pt-24 lg:pb-28"
+      className="relative overflow-hidden scroll-mt-20 pt-14 pb-20 md:pt-20 md:pb-24 lg:pt-24 lg:pb-28"
     >
       <div
         aria-hidden="true"

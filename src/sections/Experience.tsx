@@ -5,7 +5,7 @@ import { timelineItems } from "../data/experience";
 
 export function Experience() {
   return (
-    <section id="experience" className="section-padding border-t border-line/70">
+    <section id="experience" className="section-padding scroll-mt-20 border-t border-line/70">
       <div className="container-shell">
         <ScrollReveal>
           <SectionHeading

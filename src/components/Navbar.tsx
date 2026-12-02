@@ -32,15 +32,17 @@ export function Navbar() {
 
   useEffect(() => {
     setMobileOpen(false);
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   const handleNavClick = (sectionId: string) => {
     setMobileOpen(false);
     if (!isHomePage) {
       navigate(`/#${sectionId}`);
-      setTimeout(() => {
-        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
-      }, 80);
+      return;
+    }
+
+    if (sectionId === "home") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
 
@@ -51,17 +53,17 @@ export function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-200 ${
+      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-200 ${
         scrolled
-          ? "bg-page/90 backdrop-blur-md border-b border-line shadow-lg shadow-black/10"
-          : "bg-page/75 backdrop-blur-sm border-b border-transparent"
+          ? "bg-page/95 backdrop-blur-md border-b border-line shadow-lg shadow-black/15"
+          : "bg-page/80 backdrop-blur-sm border-b border-line/40"
       }`}
     >
-      <div className="container-shell flex items-center justify-between h-16 md:h-[72px]">
+      <div className="container-shell flex items-center justify-between h-16 md:h-[72px] gap-3">
         <button
           type="button"
           onClick={() => handleNavClick("home")}
-          className="inline-flex items-center gap-2.5 text-ink font-bold text-lg tracking-tight cursor-pointer min-h-[44px]"
+          className="inline-flex items-center gap-2.5 text-ink font-bold text-lg tracking-tight cursor-pointer min-h-[44px] shrink-0"
         >
           <span className="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-surface border border-line text-accent">
             <Terminal className="w-5 h-5" />
@@ -71,7 +73,7 @@ export function Navbar() {
           </span>
         </button>
 
-        <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-1">
+        <nav aria-label="Primary Navigation" className="hidden md:flex items-center gap-0.5 lg:gap-1">
           {navLinks.map((link) => {
             const isActive = isHomePage && activeSection === link.id;
             return (
@@ -79,7 +81,7 @@ export function Navbar() {
                 key={link.id}
                 type="button"
                 onClick={() => handleNavClick(link.id)}
-                className={`px-3.5 py-2 min-h-[44px] rounded-[10px] text-sm font-medium transition-colors duration-200 cursor-pointer ${
+                className={`px-2.5 lg:px-3.5 py-2 min-h-[44px] rounded-[10px] text-xs lg:text-sm font-medium transition-colors duration-200 cursor-pointer whitespace-nowrap ${
                   isActive
                     ? "text-accent bg-surface"
                     : "text-muted hover:text-ink hover:bg-surface/60"
@@ -91,7 +93,7 @@ export function Navbar() {
           })}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-2.5">
+        <div className="hidden md:flex items-center gap-2 lg:gap-2.5 shrink-0">
           <button
             type="button"
             onClick={toggleTheme}
@@ -110,11 +112,11 @@ export function Navbar() {
             size="sm"
           >
             <Download className="w-4 h-4 text-accent" />
-            Resume
+            <span className="hidden lg:inline">Resume</span>
           </Button>
         </div>
 
-        <div className="lg:hidden flex items-center gap-2">
+        <div className="md:hidden flex items-center gap-2 shrink-0">
           <button
             type="button"
             onClick={toggleTheme}
@@ -139,7 +141,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="lg:hidden border-t border-line bg-page/98 backdrop-blur-md">
+        <div className="md:hidden border-t border-line bg-page/98 backdrop-blur-md max-h-[calc(100vh-4rem)] overflow-y-auto">
           <nav aria-label="Mobile Navigation" className="container-shell py-4 flex flex-col gap-1">
             {navLinks.map((link) => {
               const isActive = isHomePage && activeSection === link.id;

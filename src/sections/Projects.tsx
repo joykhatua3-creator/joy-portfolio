@@ -35,7 +35,7 @@ export function Projects() {
   const additionalProjects = filteredProjects.filter((p) => !p.featured);
 
   return (
-    <section id="projects" className="section-padding border-t border-line/70">
+    <section id="projects" className="section-padding scroll-mt-20 border-t border-line/70">
       <div className="container-shell">
         <ScrollReveal>
           <SectionHeading

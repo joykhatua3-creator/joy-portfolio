@@ -5,7 +5,7 @@ import { skillGroups } from "../data/skills";
 
 export function Skills() {
   return (
-    <section id="skills" className="section-padding border-t border-line/70">
+    <section id="skills" className="section-padding scroll-mt-20 border-t border-line/70">
       <div className="container-shell">
         <ScrollReveal>
           <SectionHeading
