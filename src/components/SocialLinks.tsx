@@ -57,7 +57,7 @@ const socialItems = [
   },
   {
     name: "Email",
-    href: "mailto:hello@devfolio.dev",
+    href: "mailto:hello@devjoy.dev",
     icon: Mail,
     external: false,
   },
@@ -73,7 +73,7 @@ export function SocialLinks({ className = "", showLabels = false }: SocialLinksP
           target={external ? "_blank" : undefined}
           rel={external ? "noopener noreferrer" : undefined}
           aria-label={name}
-          className="inline-flex items-center justify-center gap-2 min-h-[44px] min-w-[44px] px-3 rounded-[10px] bg-[#141D2E] border border-[#273449] text-[#A5B4C8] hover:text-[#63D6A5] hover:border-[#63D6A5]/50 hover:bg-[#1E293B] transition-all duration-200"
+          className="inline-flex items-center justify-center gap-2 min-h-[44px] min-w-[44px] px-3 rounded-[10px] bg-surface border border-line text-muted hover:text-accent hover:border-accent/50 hover:bg-elevated transition-all duration-200"
         >
           <Icon className="w-5 h-5 shrink-0" />
           {showLabels && <span className="text-sm font-medium">{name}</span>}

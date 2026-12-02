@@ -29,14 +29,14 @@ export function ProjectFilter({
             onClick={() => onSelect(category)}
             className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-[10px] text-sm font-medium transition-all duration-200 cursor-pointer ${
               isSelected
-                ? "bg-[#63D6A5] text-[#0B1120] font-semibold"
-                : "bg-[#141D2E] text-[#A5B4C8] border border-[#273449] hover:text-[#F1F5F9] hover:border-[#63D6A5]/45"
+                ? "bg-accent text-accent-fg font-semibold"
+                : "bg-surface text-muted border border-line hover:text-ink hover:border-accent/45"
             }`}
           >
             <span>{category}</span>
             <span
               className={`text-xs px-1.5 py-0.5 rounded-md ${
-                isSelected ? "bg-[#0B1120]/15 text-[#0B1120]" : "bg-[#0B1120] text-[#A5B4C8]"
+                isSelected ? "bg-accent-fg/15 text-accent-fg" : "bg-page text-muted"
               }`}
             >
               {counts[category]}

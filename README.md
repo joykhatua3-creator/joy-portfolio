@@ -1,10 +1,11 @@
-# DEVFOLIO — Full-Stack Developer Portfolio
+# DEV JOY — Full-Stack Developer Portfolio
 
-A clean, responsive, dark-navy & emerald developer portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **React Router**, **Framer Motion**, and **Lucide React**.
+A clean, responsive, dark/light-themed developer portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **React Router**, **Framer Motion**, and **Lucide React**.
 
 ## Features
 
-- **Responsive Navigation**: Sticky navbar with active section highlighting, smooth scrolling, and mobile drawer menu.
+- **Responsive Navigation & Theme Toggle**: Sticky navbar with active section highlighting, smooth scrolling, dark/light theme switcher (FR-13), and mobile drawer menu.
+- **Scroll Reveal Animations**: Subtle, accessible viewport reveal transitions powered by Framer Motion (FR-14).
 - **Hero & About**: Clear developer positioning, resume download CTA, social links, and concise bio.
 - **Skills Matrix**: Grouped skills across Frontend, Backend, Database, Tools & Workflow, and Currently Learning.
 - **7-Project Showcase**: 3 featured case studies + 4 additional projects with category filtering (`All`, `Full-Stack`, `Real-Time`, `Frontend & Analytics`).

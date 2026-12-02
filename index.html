@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="DEVFOLIO — Full-Stack Developer Portfolio showcasing production-ready web applications, technical case studies, and engineering skills."
+      content="DEV JOY — Full-Stack Developer Portfolio showcasing production-ready web applications, technical case studies, and engineering skills."
     />
-    <meta property="og:title" content="DEVFOLIO | Full-Stack Developer Portfolio" />
+    <meta property="og:title" content="DEV JOY | Full-Stack Developer Portfolio" />
     <meta
       property="og:description"
       content="Full-Stack Developer specializing in React, TypeScript, Node.js, and scalable web applications."
@@ -21,9 +21,19 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <title>DEVFOLIO | Full-Stack Developer Portfolio</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("devjoy-theme");
+          if (saved === "light") {
+            document.documentElement.classList.add("light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>DEV JOY | Full-Stack Developer Portfolio</title>
   </head>
-  <body class="bg-[#0B1120] text-[#F1F5F9] antialiased selection:bg-[#63D6A5]/20 selection:text-[#63D6A5]">
+  <body class="bg-page text-ink antialiased selection:bg-accent/20 selection:text-accent transition-colors duration-200">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

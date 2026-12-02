@@ -103,18 +103,18 @@ export function ContactForm() {
       setForm(initialState);
     } catch {
       setStatus("error");
-      setFeedback("Could not send your message right now. Please email hello@devfolio.dev directly.");
+      setFeedback("Could not send your message right now. Please email hello@devjoy.dev directly.");
     }
   };
 
   const inputBase =
-    "w-full min-h-[44px] rounded-[10px] bg-[#0B1120] border border-[#273449] px-4 py-2.5 text-sm sm:text-base text-[#F1F5F9] placeholder:text-[#A5B4C8]/60 focus:outline-none focus:border-[#63D6A5] focus:ring-1 focus:ring-[#63D6A5] transition-colors";
+    "w-full min-h-[44px] rounded-[10px] bg-page border border-line px-4 py-2.5 text-sm sm:text-base text-ink placeholder:text-muted/60 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors";
 
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-[14px] bg-[#141D2E] border border-[#273449] p-6 sm:p-8 space-y-5"
+      className="rounded-[14px] bg-surface border border-line p-6 sm:p-8 space-y-5"
     >
       {/* Anti-spam honeypot */}
       <div className="hidden" aria-hidden="true">
@@ -132,13 +132,13 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="contact-name" className="block text-sm font-medium text-[#F1F5F9] mb-2">
+          <label htmlFor="contact-name" className="block text-sm font-medium text-ink mb-2">
             Name
           </label>
           <input
             id="contact-name"
             type="text"
-            placeholder="Alex Morgan"
+            placeholder="Joy"
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             aria-invalid={Boolean(errors.name)}
@@ -148,13 +148,13 @@ export function ContactForm() {
         </div>
 
         <div>
-          <label htmlFor="contact-email" className="block text-sm font-medium text-[#F1F5F9] mb-2">
+          <label htmlFor="contact-email" className="block text-sm font-medium text-ink mb-2">
             Email
           </label>
           <input
             id="contact-email"
             type="email"
-            placeholder="alex@company.com"
+            placeholder="you@company.com"
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             aria-invalid={Boolean(errors.email)}
@@ -165,7 +165,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="contact-subject" className="block text-sm font-medium text-[#F1F5F9] mb-2">
+        <label htmlFor="contact-subject" className="block text-sm font-medium text-ink mb-2">
           Subject
         </label>
         <input
@@ -181,7 +181,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="contact-message" className="block text-sm font-medium text-[#F1F5F9] mb-2">
+        <label htmlFor="contact-message" className="block text-sm font-medium text-ink mb-2">
           Message
         </label>
         <textarea
@@ -199,7 +199,7 @@ export function ContactForm() {
       {status === "success" && (
         <div
           role="status"
-          className="flex items-start gap-2.5 rounded-[10px] bg-[#63D6A5]/10 border border-[#63D6A5]/40 p-3.5 text-sm text-[#63D6A5]"
+          className="flex items-start gap-2.5 rounded-[10px] bg-accent/10 border border-accent/40 p-3.5 text-sm text-accent"
         >
           <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" />
           <span>{feedback}</span>
@@ -209,7 +209,7 @@ export function ContactForm() {
       {status === "error" && (
         <div
           role="alert"
-          className="flex items-start gap-2.5 rounded-[10px] bg-rose-500/10 border border-rose-500/40 p-3.5 text-sm text-rose-300"
+          className="flex items-start gap-2.5 rounded-[10px] bg-rose-500/10 border border-rose-500/40 p-3.5 text-sm text-rose-400"
         >
           <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
           <span>{feedback}</span>

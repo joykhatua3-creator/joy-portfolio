@@ -34,11 +34,11 @@ export type ButtonProps = ButtonAsButton | ButtonAsAnchor | ButtonAsLink;
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-[#63D6A5] text-[#0B1120] font-semibold hover:bg-[#52c494] focus-visible:ring-2 focus-visible:ring-[#63D6A5] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1120]",
+    "bg-accent text-accent-fg font-semibold hover:bg-accent-hover focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-page",
   secondary:
-    "bg-[#141D2E] text-[#F1F5F9] border border-[#273449] font-medium hover:bg-[#1E293B] hover:border-[#63D6A5]/50 focus-visible:ring-2 focus-visible:ring-[#63D6A5] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1120]",
+    "bg-surface text-ink border border-line font-medium hover:bg-elevated hover:border-accent/50 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-page",
   ghost:
-    "bg-transparent text-[#A5B4C8] font-medium hover:text-[#F1F5F9] hover:bg-[#1E293B]/70 focus-visible:ring-2 focus-visible:ring-[#63D6A5]",
+    "bg-transparent text-muted font-medium hover:text-ink hover:bg-elevated/70 focus-visible:ring-2 focus-visible:ring-accent",
 };
 
 const sizeClasses: Record<Size, string> = {

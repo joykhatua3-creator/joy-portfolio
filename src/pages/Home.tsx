@@ -8,7 +8,7 @@ import { Skills } from "../sections/Skills";
 
 export function Home() {
   useEffect(() => {
-    document.title = "DEVFOLIO | Full-Stack Developer Portfolio";
+    document.title = "DEV JOY | Full-Stack Developer Portfolio";
   }, []);
 
   return (
